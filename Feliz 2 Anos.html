@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>2 Anos ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* PÁGINAS */
+.page {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.page.active {
+    display: flex;
+}
+
+/* PRIMEIRA PÁGINA */
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.heart {
+    font-size: 120px;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* SEGUNDA PÁGINA */
+.center-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.center-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 26px;
+    text-align: center;
+    z-index: 2;
+}
+
+/* IMAGENS */
+.photo {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+/* POSIÇÕES DAS FOTOS */
+.p1 { top: 10%; left: 50%; transform: translateX(-50%); }
+.p2 { top: 35%; left: 10%; }
+.p3 { top: 35%; right: 10%; }
+.p4 { bottom: 10%; left: 20%; }
+.p5 { bottom: 10%; right: 20%; }
+</style>
+</head>
+
+<body>
+
+<!-- PRIMEIRA PÁGINA -->
+<div id="page1" class="page active">
+    <div class="title">Clique no coração ❤️</div>
+    <div class="heart" onclick="abrir()">❤️</div>
+</div>
+
+<!-- SEGUNDA PÁGINA -->
+<div id="page2" class="page">
+    <div class="center-wrapper">
+
+        <div class="center-text">
+            Feliz 2 anos, amor! ❤️<br>
+            Eu não esperava que você se tornaria tão importante para mim, mas hoje não consigo me ver sem você. Você é parte de mim, do meu coração e da minha vida. Te amo muito, amor da minha vida.
+        </div>
+
+        <!-- IMAGENS (SEM .jpg) -->
+        <img src="img/foto1.jpg" class="photo p1">
+<img src="img/foto2.jpg" class="photo p2">
+<img src="img/foto3.jpg" class="photo p3">
+<img src="img/foto4.jpg" class="photo p4">
+<img src="img/foto5.jpg" class="photo p5">
+
+
+    </div>
+</div>
+
+<script>
+function abrir() {
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+}
+</script>
+
+</body>
+</html>
